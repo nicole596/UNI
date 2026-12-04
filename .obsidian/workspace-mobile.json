@@ -11,14 +11,12 @@
             "id": "4b68248f3a885d47",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Algoritmia Avanzada/08. Contenedores Asociativos.md",
-                "mode": "source",
-                "source": false
+                "file": "Recursos/Pasted image 20260921111158.png"
               },
-              "icon": "lucide-file",
-              "title": "08. Contenedores Asociativos"
+              "icon": "lucide-image",
+              "title": "Pasted image 20260921111158"
             }
           }
         ]
@@ -169,6 +167,7 @@
   },
   "active": "4b68248f3a885d47",
   "lastOpenFiles": [
+    "Recursos/Pasted image 20260921105305.png",
     "Algoritmia Avanzada/08. Contenedores Asociativos.md",
     "Algoritmia Avanzada/07. List.md",
     "Fisica 2/Sin título.md",
@@ -182,7 +181,6 @@
     "Recursos/Pasted image 20260921111140.png",
     "Recursos/Pasted image 20260921111055.png",
     "Recursos/Pasted image 20260921110103.png",
-    "Recursos/Pasted image 20260921105305.png",
     "Recursos",
     "Algoritmia Avanzada/Sin título 2.md",
     "Algoritmia Avanzada/Sin título 1.md",
