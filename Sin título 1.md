@@ -24,7 +24,7 @@ Prim aplica esta regla varias veces, y así va haciendo crecer un único árbol.
 
 **Guion:**
 
-"Esto se traduce en cuatro pasos, que ven en las tarjetas. Primero, marcamos un vértice inicial como visitado. Segundo, metemos sus aristas en una cola de prioridad. Tercero, sacamos la arista más barata de la cola.
+"Esto se traduce en cuatro pasos. Primero, marcamos un vértice inicial como visitado. Segundo, metemos sus aristas en una cola de prioridad. Tercero, sacamos la arista más barata de la cola.
 
 El cuarto paso es el más importante. Si esa arista lleva a un vértice nuevo, lo agregamos al árbol y metemos sus aristas en la cola. Si no, la descartamos, porque es una arista obsoleta.
 
@@ -43,7 +43,7 @@ Repetimos hasta tener V menos 1 aristas.
 
 "Para entenderlo de mejor manera, usaremos este grafo, que será el mismo para todo el equipo. Tiene 8 vértices y 13 aristas.
 
-Lo elegimos porque no es trivial. En el grafo: A-B y D-E pesan 4, y eso crea un empate. B-D y F-H pesan 5, son baratas, pero no se eligen. Además, esto genera entradas obsoletas en la cola, que veremos enseguida.
+Lo elegimos porque no es trivial. En el grafo las aristas A-B y D-E pesan 4, y eso crea un empate. B-D y F-H pesan 5, son baratas, pero no se eligen. Además, esto genera entradas obsoletas en la cola, que veremos enseguida.
 
 Partimos desde el vértice A."
 
