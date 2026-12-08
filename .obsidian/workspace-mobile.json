@@ -41,7 +41,7 @@
               "state": {
                 "file": "Sin título 1.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Sin título 1"
