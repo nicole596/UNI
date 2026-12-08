@@ -104,7 +104,7 @@ Miren la línea de cola en esta diapositiva. B-D y B-C aparecen marcadas como ob
 
 "En la iteración 6 entra G por la arista F-G, de peso 3, y el acumulado sube a 18.
 
-En la 7, la última, sale G-H con peso 4. Es interesante porque F-H, con 5, también llegaba a H, pero G-H es más barata. La cola ofrece las dos, y gana la mínima.
+En la 7, la última, sale G-H con peso 4.
 
 Con esto llegamos a 7 aristas, que es exactamente V menos 1, y el algoritmo termina."
 
