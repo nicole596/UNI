@@ -73,7 +73,7 @@ A la derecha, la segunda iteración. Ya entró C, así que se sumaron sus arista
 
 "Aquí aparece el empate. En la línea de cola, A-B y D-E pesan 4 las dos. Nuestra regla es elegir la arista cuyo vértice visitado aparece antes en el alfabeto, así que sale A-B.
 
-El orden de desempate no cambia el peso total, solo el orden en que se construye el árbol. Las dos aristas eran seguras.
+El orden de desempate no cambia el peso total, solo el orden en que se construye el árbol. Las dos aristas eran seguras y ambas pertenecían a un MST diferente.
 
 Y fíjense en algo importante: al entrar B, no se agrega ninguna arista nueva a la cola, porque B-C y B-D ya llevan a vértices visitados. El acumulado es 9."
 
