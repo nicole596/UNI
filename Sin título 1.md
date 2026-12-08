@@ -120,7 +120,7 @@ Con esto llegamos a 7 aristas, que es exactamente V menos 1, y el algoritmo term
 
 "Este es el árbol final. El número grande de la derecha, 22, es el peso total, y es la suma de las aristas verdes que vemos en el grafo.
 
-La razón de que sea el mínimo es la que vimos al inicio: cada vez que sacamos una arista, era la más barata del corte en ese momento. Esa es la garantía de Prim.
+La razón de que sea el mínimo es la que vimos al inicio: cada vez que sacamos una arista, era la más barata del corte en ese momento
 
 Este resultado, peso 22 con estas 7 aristas, es el que mi compañero del bloque 4 reproducirá en C++."
 
