@@ -30,7 +30,6 @@ El cuarto paso es el más importante. Si esa arista lleva a un vértice nuevo, l
 
 Repetimos hasta tener V menos 1 aristas. Recuerden estos tres elementos: conjunto visitado, cola de prioridad y aristas candidatas, porque mis compañeros los usarán en sus bloques."
 
-**Si añades el pseudocódigo:** fusiónalo con esta diapositiva y explica cuatro zonas, sin leer línea por línea: la preparación, la extracción de la mínima, el descarte de obsoletas y el ingreso de nuevas candidatas. Aclara que es la variante perezosa (_lazy Prim_), equivalente a la de Cormen que usa claves. Pie: "Adaptado de Sedgewick y Wayne (2011), sec. 4.3".
 
 ## Diapositiva 3: El grafo de prueba (40 s)
 
