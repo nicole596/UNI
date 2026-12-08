@@ -61,8 +61,6 @@ Partimos desde el vértice A."
 
 A la derecha, la segunda iteración. Ya entró C, así que se sumaron sus aristas a la cola. Ahora la mínima es C-D con peso 3, que sale. El acumulado pasa a 5.
 
-Noten que el corte cambió: ahora los visitados son A, C y D."
-
 ## Diapositiva 5: Iteración 3, el empate (50 s)
 
 **En pantalla:** un grafo y su cola, con A-B y D-E en las primeras posiciones.
