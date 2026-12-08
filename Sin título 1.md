@@ -8,7 +8,7 @@
 
 **Guion:**
 
-"Todo el algoritmo descansa en una sola idea, que es la que vemos en esta diapositiva. Imaginen que dividimos los vértices en dos grupos: los visitados, a la izquierda de la línea roja, y los no visitados, a la derecha.
+"Todo el algoritmo se fundamenta en una sola idea, que es la que vemos en esta diapositiva. Imaginen que dividimos los vértices en dos grupos: los visitados, a la izquierda de la línea roja, y los no visitados, a la derecha.
 
 Varias aristas cruzan esa línea: C-E con peso 7, D-F con peso 8 y D-E con peso 4, que es la que está en naranja. La más barata, D-E, es una arista segura, y segura significa que está arista pertenece a un MST. Esta propiedad es el teorema del corte que presentan Cormen y colaboradores.
 
