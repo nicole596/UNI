@@ -57,7 +57,7 @@ Partimos desde el vértice A."
 
 **Guion:**
 
-"A la izquierda tenemos la primera iteración. Solo A está visitado, y en la línea de cola vemos dos candidatas: A-B con 4 y A-C con 2. Sale A-C, la naranja, y el acumulado es 2.
+"A la izquierda tenemos la primera iteración. Solo A está visitado, y en la línea de cola vemos dos candidatas: A-B con 4 y A-C con 2. De estás dos se escoge A-C, la naranja, y el acumulado es 2.
 
 A la derecha, la segunda iteración. Ya entró C, así que se sumaron sus aristas a la cola. Ahora la mínima es C-D con peso 3, que sale. El acumulado pasa a 5.
 
