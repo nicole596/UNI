@@ -41,7 +41,7 @@ Repetimos hasta tener V menos 1 aristas.
 
 **Guion:**
 
-"Para ver todo esto en acción, usaremos este grafo, que será el mismo para todo el equipo. Tiene 8 vértices y 13 aristas.
+"Para entenderlo de mejor manera, usaremos este grafo, que será el mismo para todo el equipo. Tiene 8 vértices y 13 aristas.
 
 Lo elegimos porque no es trivial. Fíjense en el grafo: A-B y D-E pesan 4, y eso crea un empate. B-D y F-H pesan 5, son baratas, pero no se eligen. Además, esto genera entradas obsoletas en la cola, que veremos enseguida.
 
