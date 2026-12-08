@@ -91,7 +91,6 @@ Además, al entrar B, no se agrega ninguna arista nueva a la cola, porque B-C y 
 
 Miren la línea de cola en esta diapositiva. B-D y B-C aparecen marcadas como obsoletas. Son aristas baratas, de 5 y de 6, pero sus dos extremos ya están dentro del árbol. No las elegimos porque si lo hiciéramos, formaríamos un ciclo.
 
-Por eso el paso 4 del algoritmo es tan impo
 
 ## Diapositiva 7: Iteraciones 6 y 7 (50 s)
 
