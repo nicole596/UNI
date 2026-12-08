@@ -28,7 +28,7 @@ Prim aplica esta regla una y otra vez, y así va haciendo crecer un único árbo
 
 El cuarto paso es el más importante. Si esa arista lleva a un vértice nuevo, lo agregamos al árbol y metemos sus aristas en la cola. Si no, la descartamos, porque es una arista obsoleta.
 
-Repetimos hasta tener V menos 1 aristas. Recuerden estos tres elementos: conjunto visitado, cola de prioridad y aristas candidatas, porque mis compañeros los usarán en sus bloques."
+Repetimos hasta tener V menos 1 aristas. 
 
 
 ## Diapositiva 3: El grafo de prueba (40 s)
